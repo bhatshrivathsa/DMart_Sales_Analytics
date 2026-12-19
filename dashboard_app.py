@@ -63,7 +63,7 @@ PALETTE  = [C_BLUE, C_PURPLE, C_GREEN, C_ORANGE, C_RED, C_TEAL,
 # ─────────────────────────────────────────
 app = Dash(
     __name__,
-    title="DMart South India — Analytics Dashboard",
+    title="EMart South India — Analytics Dashboard",
     suppress_callback_exceptions=True,
 )
 
